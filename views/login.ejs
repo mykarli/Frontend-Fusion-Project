@@ -1,0 +1,29 @@
+<div class="container my-5 py-5 animate__animated animate__zoomIn">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+                <div class="bg-primary p-4 text-center text-white">
+                    <i class="bi bi-person-circle display-4"></i>
+                    <h3 class="fw-bold mt-2">Tekrar Hoş Geldin</h3>
+                    <p class="small opacity-75">Frontend Fusion dünyasına giriş yap</p>
+                </div>
+                <div class="card-body p-4 p-md-5">
+                    <form action="/login" method="POST">
+                        <div class="form-floating mb-3">
+                            <input type="email" name="email" class="form-control rounded-pill px-4" id="email" placeholder="ad@ornek.com" required>
+                            <label for="email" class="px-4 text-muted">E-posta Adresi</label>
+                        </div>
+                        <div class="form-floating mb-4">
+                            <input type="password" name="password" class="form-control rounded-pill px-4" id="password" placeholder="Şifre" required>
+                            <label for="password" class="px-4 text-muted">Şifre</label>
+                        </div>
+                        <button class="btn btn-primary btn-lg w-100 rounded-pill shadow-sm fw-bold py-3 mb-3" type="submit">Giriş Yap</button>
+                        <div class="text-center">
+                            <a href="/register" class="text-decoration-none small fw-bold text-primary">Henüz hesabın yok mu? Kaydol</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

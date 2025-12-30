@@ -1,0 +1,104 @@
+:root {
+  --primary-color: #4caf50;
+  --secondary-color: #f44336;
+  --font-family: 'Arial, sans-serif';
+  --background-color: #f8f9fa;
+  --text-color: #333;
+}
+
+* {
+  margin: 0;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: var(--font-family);
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  line-height: 1.6;
+}
+
+/* Bu kısım, kartlara hafif gölge ve yuvarlak köşe verir */
+.card {
+  border-radius: 0.5rem; /* Kart köşelerini yuvarlatır */
+  /* Bootstrap shadow-sm zaten ekstra gölge veriyor, istenirse artırılabilir */
+}
+
+/* Bu kısım, h2 başlıkları için üst boşluk tanımlar */
+h2 {
+  margin-top: 1rem;
+}
+
+/* Bu kısım, invalid input'ların kenarlık rengini iyileştirmek için kullanılır */
+.was-validated .form-control:invalid,
+.form-control.is-invalid {
+  border-color: #dc3545; /* Bootstrap danger rengi */
+}
+
+/* Bu kısım, geçerli (valid) input'lar için kenarlık rengini tanımlar */
+.was-validated .form-control:valid,
+.form-control.is-valid {
+  border-color: #198754; /* Bootstrap success rengi */
+}
+
+/* NAV LEFT - CENTER - RIGHT*/
+#collapsibleNavId {
+  display: flex !important;
+  /* justify-content: space-between; */
+  align-items: center;
+  width: 100%;
+}
+
+/* LEFT */
+.navbar_left_class {
+  display: flex;
+  align-items: center;
+  margin-right: auto;
+}
+
+/* CENTER */
+.navbar_center_class {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  max-width: 20rem; /*20*16=320px */
+}
+
+.navbar_center_class .form-conrol {
+  min-width: 10rem;
+}
+
+/* RIGHT */
+.navbar_right_class {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+.navbar_right_class .nav-item + .nav-item {
+  margin-left: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  /* Küçük ekranlarda navbar öğelerini dikey hizala */
+  #collapsibleNavId {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar_left_class,
+  .navbar_center_class,
+  .navbar_right_class {
+    margin: 0 0 0.5rem 0;
+  }
+
+  .navbar_center_class {
+    justify-content: flex-start;
+  }
+}

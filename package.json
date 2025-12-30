@@ -1,0 +1,51 @@
+{
+  "name": "techcareer_2025_aralik_frontend_fusion",
+  "version": "1.0.0",
+  "description": " html5,css3,js, ejs, express ile frontend fusion uygulamasi",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "npm-run-all --parallel dev:server dev:browser",
+    "dev:server": "nodemon server.js",
+    "dev:browser": "browser-sync start --proxy \"http://localhost:3000\" --port 3001 --files \"views/**/*.ejs\" \"public/**/*.css\" \"public/**/*.js\"",
+    "build": "node scripts/copy-toastify.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hamitmizrak/Techcareer_2025_Aral-k_frontend_fusion.git"
+  },
+  "keywords": [
+    "html5",
+    "css3",
+    "javascript",
+    "ejs",
+    "express",
+    "frontend",
+    "fusion"
+  ],
+  "author": "MsC Computer Engineer Hamit MIZRAK",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/hamitmizrak/Techcareer_2025_Aral-k_frontend_fusion/issues"
+  },
+  "homepage": "https://github.com/hamitmizrak/Techcareer_2025_Aral-k_frontend_fusion#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "body-parser": "^2.2.1",
+    "dotenv": "^17.2.3",
+    "ejs": "^3.1.10",
+    "express": "^5.2.1",
+    "express-ejs-layouts": "^2.5.1",
+    "express-session": "^1.18.2",
+    "morgan": "^1.10.1",
+    "toastify-js": "^1.12.0",
+    "winston": "^3.19.0"
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.4",
+    "nodemon": "^3.1.11",
+    "npm-run-all": "^4.1.5"
+  }
+}

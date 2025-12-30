@@ -1,0 +1,43 @@
+<div class="container my-5 py-5 animate__animated animate__fadeInUp">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-lg border-0 rounded-4 overflow-hidden">
+                <div class="bg-primary p-4 text-center text-white">
+                    <i class="bi bi-person-plus-fill display-4"></i>
+                    <h3 class="fw-bold mt-2">Aramıza Katıl</h3>
+                    <p class="small opacity-75">Frontend dünyasında yeni bir sayfa aç</p>
+                </div>
+                <div class="card-body p-4 p-md-5">
+                    <form action="/register" method="POST">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-floating mb-3">
+                                    <input type="text" name="name" class="form-control rounded-pill px-4" id="name" placeholder="Ad" required>
+                                    <label for="name" class="px-4 text-muted">Adınız</label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating mb-3">
+                                    <input type="text" name="surname" class="form-control rounded-pill px-4" id="surname" placeholder="Soyad" required>
+                                    <label for="surname" class="px-4 text-muted">Soyadınız</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="form-floating mb-3">
+                            <input type="email" name="email" class="form-control rounded-pill px-4" id="email" placeholder="ad@ornek.com" required>
+                            <label for="email" class="px-4 text-muted">E-posta</label>
+                        </div>
+                        <div class="form-floating mb-4">
+                            <input type="password" name="password" class="form-control rounded-pill px-4" id="password" placeholder="Şifre" required>
+                            <label for="password" class="px-4 text-muted">Şifre Oluştur</label>
+                        </div>
+                        <button class="btn btn-primary btn-lg w-100 rounded-pill shadow-sm fw-bold py-3 mb-3" type="submit">Hesap Oluştur</button>
+                        <div class="text-center">
+                            <a href="/login" class="text-decoration-none small fw-bold text-primary">Zaten üye misin? Giriş yap</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

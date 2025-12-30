@@ -1,0 +1,122 @@
+<header class="hero-section text-center animate__animated animate__fadeIn">
+    <div class="container py-5">
+        <span class="badge bg-white text-primary mb-3 px-3 py-2 rounded-pill fw-bold">TECHCAREER 2025</span>
+        <h1 class="display-3 fw-bold mb-4">Geleceği Kodla, Dünyayı Değiştir</h1>
+        <p class="lead mb-5 opacity-75">Hamit Mızrak ile Frontend Fusion eğitiminde geliştirdiğim modern web projesi.</p>
+        <div class="d-flex justify-content-center gap-3">
+            <button class="btn btn-light btn-lg px-5 py-3 rounded-pill fw-bold shadow">Projeyi İncele</button>
+            <button class="btn btn-outline-light btn-lg px-5 py-3 rounded-pill">Github'da Gör</button>
+        </div>
+    </div>
+</header>
+
+<div class="container my-5 py-5">
+    <div class="row g-4 text-center">
+        <div class="col-md-4 animate__animated animate__fadeInUp">
+            <div class="card shadow-sm h-100 p-4 border-bottom border-4 border-primary">
+                <i class="bi bi-code-square display-4 text-primary mb-3"></i>
+                <h3 class="h5 fw-bold">Temiz Kod</h3>
+                <p class="text-muted small">EJS ve Express.js ile modüler, okunabilir ve ölçeklenebilir bir yapı.</p>
+            </div>
+        </div>
+        <div class="col-md-4 animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+            <div class="card shadow-sm h-100 p-4 border-bottom border-4 border-warning">
+                <i class="bi bi-lightning-fill display-4 text-warning mb-3"></i>
+                <h3 class="h5 fw-bold">Hızlı Performans</h3>
+                <p class="text-muted small">Node.js altyapısı sayesinde yüksek hızda sayfa yüklemeleri.</p>
+            </div>
+        </div>
+        <div class="col-md-4 animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+            <div class="card shadow-sm h-100 p-4 border-bottom border-4 border-success">
+                <i class="bi bi-phone display-4 text-success mb-3"></i>
+                <h3 class="h5 fw-bold">Tam Uyumlu</h3>
+                <p class="text-muted small">Bootstrap 5 ile tüm mobil cihazlarda kusursuz görünüm.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="container mb-5 py-5 bg-primary rounded-5 text-white shadow-lg animate__animated animate__fadeIn">
+    <div class="row text-center g-4">
+        <div class="col-6 col-md-3">
+            <h2 class="fw-bold counter" data-target="12">0</h2>
+            <p class="small opacity-75">Haftalık Eğitim</p>
+        </div>
+        <div class="col-6 col-md-3">
+            <h2 class="fw-bold counter" data-target="45">0</h2>
+            <p class="small opacity-75">Tamamlanan Modül</p>
+        </div>
+        <div class="col-6 col-md-3">
+            <h2 class="fw-bold counter" data-target="1500">0</h2>
+            <p class="small opacity-75">Satır Kod</p>
+        </div>
+        <div class="col-6 col-md-3">
+            <h2 class="fw-bold counter" data-target="100">0</h2>
+            <p class="small opacity-75">Motivasyon</p>
+        </div>
+    </div>
+</section>
+
+<section class="container my-5 py-5">
+    <h2 class="text-center fw-bold mb-5">Öğrenci Deneyimleri</h2>
+    <div class="row g-4">
+        <div class="col-md-6">
+            <div class="testimonial-card animate__animated animate__fadeInLeft">
+                <p class="text-muted italic">"Bu eğitim sayesinde backend ve frontend dünyası arasındaki bağı çok daha iyi anladım. Tasarım odaklı yaklaşım ufkumu açtı."</p>
+                <div class="d-flex align-items-center mt-4">
+                    <div class="bg-primary text-white rounded-circle p-2 me-3"><i class="bi bi-person"></i></div>
+                    <div>
+                        <h6 class="mb-0 fw-bold">Ali Yılmaz</h6>
+                        <small class="text-muted">Full Stack Geliştirici Adayı</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="testimonial-card animate__animated animate__fadeInRight">
+                <p class="text-muted italic">"EJS şablon motorunu bu kadar modern bir arayüzle kullanabileceğimizi tahmin etmezdim. Hamit Hoca'ya teşekkürler!"</p>
+                <div class="d-flex align-items-center mt-4">
+                    <div class="bg-primary text-white rounded-circle p-2 me-3"><i class="bi bi-person"></i></div>
+                    <div>
+                        <h6 class="mb-0 fw-bold">Ayşe Demir</h6>
+                        <small class="text-muted">Frontend Developer</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="container my-5 py-5 text-center">
+    <div class="bg-dark text-white p-5 rounded-5 shadow-lg">
+        <h2 class="fw-bold mb-3">Siz de Kendi Hikayenizi Yazın</h2>
+        <p class="opacity-75 mb-4">Modern teknolojilerle tanışmak ve projelerinizi hayata geçirmek için hazır mısınız?</p>
+        <a href="/register" class="btn btn-primary btn-lg px-5 py-3 rounded-pill fw-bold">Hemen Başla</a>
+    </div>
+</section>
+
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200;
+
+        const startCounters = () => {
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText.replace('%', '');
+                    const inc = target / speed;
+
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc) + (target === 100 && count + inc >= 100 ? "%" : "");
+                        setTimeout(updateCount, 15);
+                    } else {
+                        counter.innerText = target + (target === 100 ? "%" : "");
+                    }
+                };
+                updateCount();
+            });
+        };
+        startCounters();
+    });
+</script>
